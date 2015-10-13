@@ -6,7 +6,7 @@
 
 * [angular.js](http://toddmotto.com/ultimate-guide-to-learning-angular-js-in-one-day/)
 
- * [backbone](http://codebeerstartups.com/2012/12/a-complete-guide-for-learning-backbone-js/)
+* [backbone](http://codebeerstartups.com/2012/12/a-complete-guide-for-learning-backbone-js/)
 
 * [grunt](http://mattbailey.io/a-beginners-guide-to-grunt/)
 
@@ -89,6 +89,6 @@ Systems Of Versions Control:
 
 * [W3cValidator](https://validator.w3.org/#validate_by_input)
 
-[Различия в работе компилируемых и интерпретируемых языков программирования](http://prog-school.ru/2010/02/raznica-mezhdu-interpretiruemymi-i-kompi)
+* [Различия в работе компилируемых и интерпретируемых языков программирования](http://prog-school.ru/2010/02/raznica-mezhdu-interpretiruemymi-i-kompi)
 
 
