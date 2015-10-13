@@ -1,10 +1,10 @@
 **Javascript:**
 
-[Javascript. Сильные стороны.](https://vk.com/doc10903696_272054170?hash=25ef73bb275dc4cb0e&dl=5e6882daeafa9e6d56)
+ * [Javascript. Сильные стороны.](https://vk.com/doc10903696_272054170?hash=25ef73bb275dc4cb0e&dl=5e6882daeafa9e6d56)
 
-[javascript.ru](learn.javascript.ru)
+* [javascript.ru](learn.javascript.ru)
 
-[angular.js](http://toddmotto.com/ultimate-guide-to-learning-angular-js-in-one-day/)
+* [angular.js](http://toddmotto.com/ultimate-guide-to-learning-angular-js-in-one-day/)
 
 [backbone](http://codebeerstartups.com/2012/12/a-complete-guide-for-learning-backbone-js/)
 
