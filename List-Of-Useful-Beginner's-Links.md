@@ -38,4 +38,20 @@
 
 [W3cValidator](https://validator.w3.org/#validate_by_input)
 
+[Php Pro MVC](http://www.amazon.com/Pro-Experts-Voice-Open-Source/dp/1430241640)
+
+[JUNIT](http://blog.thecodewhisperer.com/2001/06/01/junit-a-starter-guide/)
+
+[phpUnit](http://phpunit-doc.verber.kh.ua/3.7/ru/writing-tests-for-phpunit.html)
+
+[WEB 2.0](whatis.techtarget.com/definition/Web-20-or-Web-2)
+
+[WEB Sockets]()
+
+[Php Sockets Guide](http://petukhovsky.com/simple-web-socket-on-php-from-very-start/)
+
+[Event Driven node.js](http://stackoverflow.com/questions/5599024/what-so-different-about-node-jss-event-driven-cant-we-do-that-in-asp-nets-ht)
+
+[
+
 
