@@ -52,6 +52,20 @@
 
 [Event Driven node.js](http://stackoverflow.com/questions/5599024/what-so-different-about-node-jss-event-driven-cant-we-do-that-in-asp-nets-ht)
 
-[
+[PHP Getting started](http://php.net/manual/en/getting-started.php)
+
+[php mvc how to](https://www.youtube.com/watch?v=e4S8zfLdLgQ)
+
+[bash](https://ru.wikipedia.org/wiki/Bash)
+
+[Web-Sessions](http://phpclub.ru/detail/article/sessions)
+
+[cookies](http://www.php.su/phphttp/?cookies)
+
+[Безопасность WEB-приложений](http://habrahabr.ru/post/64922/)
+
+[REST/SOAP](http://habrahabr.ru/post/131343/)
+
+[njinx](http://nginx.org/ru/)
 
 
