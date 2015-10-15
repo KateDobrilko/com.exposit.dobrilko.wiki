@@ -22,7 +22,7 @@
 
 * [PHP Getting started](http://php.net/manual/en/getting-started.php)
 
-* [php mvc how to](https://www.youtube.com/watch?v=e4S8zfLdLgQ)
+* [php mvc how to](https://www.youtube.com/watch?v=Aw28-krO7ZM&list=PL7A20112CF84B2229)
 
 * [Php Sockets Guide](http://petukhovsky.com/simple-web-socket-on-php-from-very-start/)
 
